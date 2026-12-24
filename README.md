@@ -52,4 +52,4 @@ Set it up while parked. Test new HUD messages on a desk with USB power, never wh
 
 ## License
 
-Copyright (c) 2026 Yuval Pecht. Released under the [GNU General Public License v3.0](LICENSE). It comes with no warranty.
+Copyright (c) 2026 Yuval Pecht. Released under the [GNU General Public License v3.0](LICENSE), with an [additional permission](LICENSE-EXCEPTION.md) to combine it with Google ML Kit. It comes with no warranty.
